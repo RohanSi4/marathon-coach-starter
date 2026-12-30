@@ -5,7 +5,7 @@ real training history, repeatable metrics, and a memory that improves each week.
 
 [Use this template](https://github.com/RohanSi4/marathon-coach-starter/generate)
 · [See the live fitness dashboard](https://rohansingh04.com/fitness)
-· [Read the case study](https://rohansingh04.com/projects/marathon-prep-bot)
+· [Read the case study](https://rohansingh04.com/projects/triathlon-prep-bot)
 
 This is the reusable machinery from my own marathon coaching system. It starts
 empty, interviews you about your goals and training history, then builds plans
